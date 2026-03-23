@@ -1,0 +1,4 @@
+Age,SystolicBP,DiastolicBP,BS,BodyTemp,HeartRate,RiskLevel
+25,120,80,90,98,75,Low
+30,140,90,110,99,80,High
+28,130,85,100,98.5,78,Mid
